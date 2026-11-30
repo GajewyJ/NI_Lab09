@@ -1,0 +1,15 @@
+line-length = 100
+
+[lint]
+select = [
+    "E",   # błędy stylu (PEP 8)
+    "F",   # błędy logiczne i nieużywane importy
+    "I",   # sortowanie importów
+    "B",   # typowe pułapki w Pythonie (np. domyślna pusta lista w funkcji)
+    "UP",  # nowoczesna składnia Pythona
+    "SIM", # uproszczenia kodu
+]
+
+ignore = [
+    "RUF001", "RUF002", "RUF003", # brak ostrzeżeń o polskie znaki
+]
